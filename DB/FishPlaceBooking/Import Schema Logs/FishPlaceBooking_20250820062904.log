@@ -1,0 +1,103 @@
+20.08.2025 21:29:04	This log contains information about the import schema operation into project 'FishPlaceBooking' on computer 'KATIA' by user 'vasil'.
+20.08.2025 21:29:04	Import of database schema has started.
+20.08.2025 21:29:05	Gathering error messages
+20.08.2025 21:29:05	Gathering cryptographic providers
+20.08.2025 21:29:05	Gathering credentials
+20.08.2025 21:29:05	Gathering logins
+20.08.2025 21:29:05	Gathering server roles
+20.08.2025 21:29:05	Gathering server role memberships
+20.08.2025 21:29:05	Gathering linked servers
+20.08.2025 21:29:05	Gathering linked server logins
+20.08.2025 21:29:05	Gathering routes
+20.08.2025 21:29:05	Gathering ddl triggers
+20.08.2025 21:29:05	Gathering encrypted and clr ddl triggers
+20.08.2025 21:29:05	Gathering event notifications
+20.08.2025 21:29:05	Gathering server audits
+20.08.2025 21:29:05	Gathering server audit specifications
+20.08.2025 21:29:05	Gathering event notifications
+20.08.2025 21:29:07	Gathering database credentials
+20.08.2025 21:29:07	Gathering database options
+20.08.2025 21:29:07	Gathering generic database scoped configuration option
+20.08.2025 21:29:07	Gathering users
+20.08.2025 21:29:07	Gathering roles
+20.08.2025 21:29:07	Gathering application roles
+20.08.2025 21:29:07	Gathering role memberships
+20.08.2025 21:29:07	Gathering filegroups
+20.08.2025 21:29:07	Gathering files
+20.08.2025 21:29:07	Gathering full-text catalogs
+20.08.2025 21:29:07	Gathering assemblies
+20.08.2025 21:29:07	Gathering certificates
+20.08.2025 21:29:07	Gathering asymmetric keys
+20.08.2025 21:29:07	Gathering symmetric keys
+20.08.2025 21:29:07	Gathering encrypted symmetric keys
+20.08.2025 21:29:07	Gathering database encryption keys
+20.08.2025 21:29:07	Gathering schemas
+20.08.2025 21:29:07	Gathering XML schema collections
+20.08.2025 21:29:07	Gathering user-defined data types
+20.08.2025 21:29:07	Gathering user-defined types
+20.08.2025 21:29:07	Gathering table types
+20.08.2025 21:29:07	Gathering unique keys for table types
+20.08.2025 21:29:07	Gathering primary keys for table types
+20.08.2025 21:29:07	Gathering indexes for table types
+20.08.2025 21:29:07	Gathering check constraints for table types
+20.08.2025 21:29:07	Gathering default constraints for table types
+20.08.2025 21:29:07	Gathering partition functions
+20.08.2025 21:29:07	Gathering partition schemes
+20.08.2025 21:29:07	Gathering functions
+20.08.2025 21:29:07	Gathering encrypted functions
+20.08.2025 21:29:07	Gathering aggregates
+20.08.2025 21:29:07	Gathering procedures
+20.08.2025 21:29:07	Gathering encrypted procedures
+20.08.2025 21:29:07	Gathering tables
+20.08.2025 21:29:07	Gathering primary keys
+20.08.2025 21:29:07	Gathering unique constraints
+20.08.2025 21:29:07	Gathering foreign keys
+20.08.2025 21:29:07	Gathering default constraints
+20.08.2025 21:29:07	Gathering check constraints
+20.08.2025 21:29:07	Gathering views
+20.08.2025 21:29:07	Gathering encrypted views
+20.08.2025 21:29:07	Gathering indexes
+20.08.2025 21:29:07	Gathering statistics
+20.08.2025 21:29:07	Gathering full-text index stoplists
+20.08.2025 21:29:07	Gathering search property lists
+20.08.2025 21:29:07	Gathering search properties
+20.08.2025 21:29:07	Gathering full-text indexes
+20.08.2025 21:29:07	Gathering column store indexes
+20.08.2025 21:29:07	Gathering spatial indexes
+20.08.2025 21:29:07	Gathering XML indexes
+20.08.2025 21:29:07	Gathering Selective XML indexes
+20.08.2025 21:29:07	Gathering encrypted triggers
+20.08.2025 21:29:07	Gathering triggers
+20.08.2025 21:29:07	Gathering encrypted and clr ddl triggers
+20.08.2025 21:29:07	Gathering ddl triggers
+20.08.2025 21:29:07	Creating edge constraints
+20.08.2025 21:29:07	Gathering synonyms
+20.08.2025 21:29:07	Gathering defaults
+20.08.2025 21:29:07	Gathering data constraint uddt bindings
+20.08.2025 21:29:07	Gathering rules
+20.08.2025 21:29:07	Gathering data constraint uddt bindings
+20.08.2025 21:29:07	Gathering message types
+20.08.2025 21:29:07	Gathering queues
+20.08.2025 21:29:07	Gathering contracts
+20.08.2025 21:29:07	Gathering services
+20.08.2025 21:29:07	Gathering routes
+20.08.2025 21:29:07	Gathering event notifications
+20.08.2025 21:29:07	Gathering remote service bindings
+20.08.2025 21:29:07	Gathering broker priorities
+20.08.2025 21:29:07	Gathering database audit specifications
+20.08.2025 21:29:07	Gathering signatures
+20.08.2025 21:29:07	Gathering compression options
+20.08.2025 21:29:07	Gathering sequence types
+20.08.2025 21:29:07	Gathering security policies
+20.08.2025 21:29:07	Gather column encryption keys
+20.08.2025 21:29:07	Gathering column master keys
+20.08.2025 21:29:07	Gathering external data sources
+20.08.2025 21:29:07	Gathering external file formats
+20.08.2025 21:29:07	Gathering external tables
+20.08.2025 21:29:07	Gathering extended properties
+20.08.2025 21:29:07	Gathering assemblies
+20.08.2025 21:29:07	Scanning project for duplicate elements
+20.08.2025 21:29:08	Finished duplicate element processing
+20.08.2025 21:29:08	Finished importing database.
+20.08.2025 21:29:08	A summary of the import was saved to the following location: D:\Василь\MyProj\FishPlaceBook\DB\FishPlaceBooking\Import Schema Logs\FishPlaceBooking_20250820062904.log
+20.08.2025 21:29:08	Click Finish to continue...

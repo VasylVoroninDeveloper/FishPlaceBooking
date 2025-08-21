@@ -1,0 +1,3 @@
+﻿CREATE LOGIN [KATIA\vasil]
+    FROM WINDOWS;
+

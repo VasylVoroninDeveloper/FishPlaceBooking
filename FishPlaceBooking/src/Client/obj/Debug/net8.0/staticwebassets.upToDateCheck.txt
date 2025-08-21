@@ -1,0 +1,7 @@
+wwwroot\css\loader.css
+wwwroot\favicon.ico
+wwwroot\index.html
+wwwroot\js\file.js
+wwwroot\js\scroll.js
+wwwroot\js\sounds.js
+wwwroot\media\notification.mp3

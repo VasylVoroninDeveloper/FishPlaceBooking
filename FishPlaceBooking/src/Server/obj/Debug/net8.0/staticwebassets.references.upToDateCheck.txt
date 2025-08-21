@@ -1,0 +1,1 @@
+D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Client\obj\Debug\net8.0\staticwebassets.build.json

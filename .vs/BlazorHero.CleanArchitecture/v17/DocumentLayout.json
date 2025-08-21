@@ -1,0 +1,210 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB1309A5-3FAB-48EC-B5DF-582E8DFFE138}|src\\Client\\Client.csproj|d:\\\u0432\u0430\u0441\u0438\u043B\u044C\\myproj\\fishplacebook\\src\\client\\pages\\catalog\\addeditproductmodal.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB1309A5-3FAB-48EC-B5DF-582E8DFFE138}|src\\Client\\Client.csproj|solutionrelative:src\\client\\pages\\catalog\\addeditproductmodal.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB1309A5-3FAB-48EC-B5DF-582E8DFFE138}|src\\Client\\Client.csproj|d:\\\u0432\u0430\u0441\u0438\u043B\u044C\\myproj\\fishplacebook\\src\\client\\client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DB1309A5-3FAB-48EC-B5DF-582E8DFFE138}|src\\Client\\Client.csproj|solutionrelative:src\\client\\client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|d:\\\u0432\u0430\u0441\u0438\u043B\u044C\\myproj\\fishplacebook\\src\\server\\middlewares\\requestculturemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|solutionrelative:src\\server\\middlewares\\requestculturemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|d:\\\u0432\u0430\u0441\u0438\u043B\u044C\\myproj\\fishplacebook\\src\\server\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|solutionrelative:src\\server\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|d:\\\u0432\u0430\u0441\u0438\u043B\u044C\\myproj\\fishplacebook\\src\\server\\settings\\serverpreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|solutionrelative:src\\server\\settings\\serverpreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|d:\\\u0432\u0430\u0441\u0438\u043B\u044C\\myproj\\fishplacebook\\src\\server\\controllers\\utilities\\misc\\documentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|solutionrelative:src\\server\\controllers\\utilities\\misc\\documentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|d:\\\u0432\u0430\u0441\u0438\u043B\u044C\\myproj\\fishplacebook\\src\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|solutionrelative:src\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|d:\\\u0432\u0430\u0441\u0438\u043B\u044C\\myproj\\fishplacebook\\src\\server\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|solutionrelative:src\\server\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|d:\\\u0432\u0430\u0441\u0438\u043B\u044C\\myproj\\fishplacebook\\src\\server\\controllers\\v1\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|solutionrelative:src\\server\\controllers\\v1\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|d:\\\u0432\u0430\u0441\u0438\u043B\u044C\\myproj\\fishplacebook\\src\\server\\controllers\\baseapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E306E167-C5CB-470B-A55E-60843F143B05}|src\\Server\\Server.csproj|solutionrelative:src\\server\\controllers\\baseapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 42,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddEditProductModal.razor",
+              "DocumentMoniker": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Client\\Pages\\Catalog\\AddEditProductModal.razor",
+              "RelativeDocumentMoniker": "src\\Client\\Pages\\Catalog\\AddEditProductModal.razor",
+              "ToolTip": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Client\\Pages\\Catalog\\AddEditProductModal.razor",
+              "RelativeToolTip": "src\\Client\\Pages\\Catalog\\AddEditProductModal.razor",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAAAAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T16:32:59.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Client",
+              "DocumentMoniker": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Client\\Client.csproj",
+              "RelativeDocumentMoniker": "src\\Client\\Client.csproj",
+              "ToolTip": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Client\\Client.csproj",
+              "RelativeToolTip": "src\\Client\\Client.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-20T16:32:38.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RequestCultureMiddleware.cs",
+              "DocumentMoniker": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Middlewares\\RequestCultureMiddleware.cs",
+              "RelativeDocumentMoniker": "src\\Server\\Middlewares\\RequestCultureMiddleware.cs",
+              "ToolTip": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Middlewares\\RequestCultureMiddleware.cs",
+              "RelativeToolTip": "src\\Server\\Middlewares\\RequestCultureMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T16:31:41.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CurrentUserService.cs",
+              "DocumentMoniker": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Services\\CurrentUserService.cs",
+              "RelativeDocumentMoniker": "src\\Server\\Services\\CurrentUserService.cs",
+              "ToolTip": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Services\\CurrentUserService.cs",
+              "RelativeToolTip": "src\\Server\\Services\\CurrentUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T16:31:28.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServerPreference.cs",
+              "DocumentMoniker": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Settings\\ServerPreference.cs",
+              "RelativeDocumentMoniker": "src\\Server\\Settings\\ServerPreference.cs",
+              "ToolTip": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Settings\\ServerPreference.cs",
+              "RelativeToolTip": "src\\Server\\Settings\\ServerPreference.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T16:31:21.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DocumentsController.cs",
+              "DocumentMoniker": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Controllers\\Utilities\\Misc\\DocumentsController.cs",
+              "RelativeDocumentMoniker": "src\\Server\\Controllers\\Utilities\\Misc\\DocumentsController.cs",
+              "ToolTip": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Controllers\\Utilities\\Misc\\DocumentsController.cs",
+              "RelativeToolTip": "src\\Server\\Controllers\\Utilities\\Misc\\DocumentsController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T16:31:04.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Server\\Program.cs",
+              "ToolTip": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Program.cs",
+              "RelativeToolTip": "src\\Server\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T16:30:28.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Startup.cs",
+              "RelativeDocumentMoniker": "src\\Server\\Startup.cs",
+              "ToolTip": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Startup.cs",
+              "RelativeToolTip": "src\\Server\\Startup.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAF0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T16:28:43.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Controllers\\v1\\DashboardController.cs",
+              "RelativeDocumentMoniker": "src\\Server\\Controllers\\v1\\DashboardController.cs",
+              "ToolTip": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Controllers\\v1\\DashboardController.cs",
+              "RelativeToolTip": "src\\Server\\Controllers\\v1\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T16:28:36.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BaseApiController.cs",
+              "DocumentMoniker": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Controllers\\BaseApiController.cs",
+              "RelativeDocumentMoniker": "src\\Server\\Controllers\\BaseApiController.cs",
+              "ToolTip": "D:\\\u0412\u0430\u0441\u0438\u043B\u044C\\MyProj\\FishPlaceBook\\src\\Server\\Controllers\\BaseApiController.cs",
+              "RelativeToolTip": "src\\Server\\Controllers\\BaseApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T16:28:00.909Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

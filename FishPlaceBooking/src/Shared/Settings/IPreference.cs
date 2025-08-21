@@ -1,0 +1,7 @@
+﻿namespace FishPlaceBooking.Shared.Settings
+{
+    public interface IPreference
+    {
+        public string LanguageCode { get; set; }
+    }
+}

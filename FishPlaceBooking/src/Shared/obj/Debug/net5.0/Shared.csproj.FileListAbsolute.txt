@@ -1,0 +1,13 @@
+D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Shared\bin\Debug\net5.0\FishPlaceBooking.Shared.deps.json
+D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Shared\bin\Debug\net5.0\FishPlaceBooking.Shared.dll
+D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Shared\bin\Debug\net5.0\FishPlaceBooking.Shared.pdb
+D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Shared\obj\Debug\net5.0\Shared.csproj.AssemblyReference.cache
+D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Shared\obj\Debug\net5.0\Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Shared\obj\Debug\net5.0\Shared.AssemblyInfoInputs.cache
+D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Shared\obj\Debug\net5.0\Shared.AssemblyInfo.cs
+D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Shared\obj\Debug\net5.0\Shared.csproj.CoreCompileInputs.cache
+D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Shared\obj\Debug\net5.0\Shared.sourcelink.json
+D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Shared\obj\Debug\net5.0\FishPlaceBooking.Shared.dll
+D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Shared\obj\Debug\net5.0\refint\FishPlaceBooking.Shared.dll
+D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Shared\obj\Debug\net5.0\FishPlaceBooking.Shared.pdb
+D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Shared\obj\Debug\net5.0\ref\FishPlaceBooking.Shared.dll

@@ -1,0 +1,23 @@
+﻿<SatelliteAssembly>
+  <Assembly Name="obj\Debug\net5.0\de\FishPlaceBooking.Client.resources.dll" Culture="de" DestinationSubDirectory="de\" />
+  <Assembly Name="obj\Debug\net5.0\en\FishPlaceBooking.Client.resources.dll" Culture="en" DestinationSubDirectory="en\" />
+  <Assembly Name="obj\Debug\net5.0\es\FishPlaceBooking.Client.resources.dll" Culture="es" DestinationSubDirectory="es\" />
+  <Assembly Name="obj\Debug\net5.0\id\FishPlaceBooking.Client.resources.dll" Culture="id" DestinationSubDirectory="id\" />
+  <Assembly Name="obj\Debug\net5.0\it\FishPlaceBooking.Client.resources.dll" Culture="it" DestinationSubDirectory="it\" />
+  <Assembly Name="obj\Debug\net5.0\km\FishPlaceBooking.Client.resources.dll" Culture="km" DestinationSubDirectory="km\" />
+  <Assembly Name="obj\Debug\net5.0\ru\FishPlaceBooking.Client.resources.dll" Culture="ru" DestinationSubDirectory="ru\" />
+  <Assembly Name="obj\Debug\net5.0\sv\FishPlaceBooking.Client.resources.dll" Culture="sv" DestinationSubDirectory="sv\" />
+  <Assembly Name="obj\Debug\net5.0\fr\FishPlaceBooking.Client.resources.dll" Culture="fr" DestinationSubDirectory="fr\" />
+  <Assembly Name="D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Client.Infrastructure\bin\Debug\net5.0\en\FishPlaceBooking.Client.Infrastructure.resources.dll" Culture="en" DestinationSubDirectory="en\" />
+  <Assembly Name="D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Application\bin\Debug\net5.0\en\FishPlaceBooking.Application.resources.dll" Culture="en" DestinationSubDirectory="en\" />
+  <Assembly Name="D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Client.Infrastructure\bin\Debug\net5.0\km\FishPlaceBooking.Client.Infrastructure.resources.dll" Culture="km" DestinationSubDirectory="km\" />
+  <Assembly Name="D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Application\bin\Debug\net5.0\km\FishPlaceBooking.Application.resources.dll" Culture="km" DestinationSubDirectory="km\" />
+  <Assembly Name="D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Client.Infrastructure\bin\Debug\net5.0\ru\FishPlaceBooking.Client.Infrastructure.resources.dll" Culture="ru" DestinationSubDirectory="ru\" />
+  <Assembly Name="D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Application\bin\Debug\net5.0\ru\FishPlaceBooking.Application.resources.dll" Culture="ru" DestinationSubDirectory="ru\" />
+  <Assembly Name="D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Application\bin\Debug\net5.0\de\FishPlaceBooking.Application.resources.dll" Culture="de" DestinationSubDirectory="de\" />
+  <Assembly Name="D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Application\bin\Debug\net5.0\es\FishPlaceBooking.Application.resources.dll" Culture="es" DestinationSubDirectory="es\" />
+  <Assembly Name="D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Application\bin\Debug\net5.0\fr\FishPlaceBooking.Application.resources.dll" Culture="fr" DestinationSubDirectory="fr\" />
+  <Assembly Name="D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Application\bin\Debug\net5.0\id\FishPlaceBooking.Application.resources.dll" Culture="id" DestinationSubDirectory="id\" />
+  <Assembly Name="D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Application\bin\Debug\net5.0\it\FishPlaceBooking.Application.resources.dll" Culture="it" DestinationSubDirectory="it\" />
+  <Assembly Name="D:\Василь\MyProj\FishPlaceBook\FishPlaceBooking\src\Application\bin\Debug\net5.0\sv\FishPlaceBooking.Application.resources.dll" Culture="sv" DestinationSubDirectory="sv\" />
+</SatelliteAssembly>
